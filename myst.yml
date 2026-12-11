@@ -1,0 +1,14 @@
+version: 1
+project:
+  title: Police Activity and Time in Berkeley
+  authors:
+    - name: Ishitha Vemula
+    - name: Anika Kasula
+    - name: Preisha Agarwal
+  github: https://github.com/UCB-stat159-f26/final-project-2-team-5
+  toc:
+    - file: index.md
+    - file: notebooks/01_data_cleaning.ipynb
+    - file: notebooks/04_calendar.ipynb
+site:
+  template: book-theme
