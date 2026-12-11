@@ -1,5 +1,5 @@
 import pandas as pd
-from src.utils import load_clean, assign_time_block
+from src.utils import (load_clean, assign_time_block, is_dark, rate_by_group)
 
 def test_load_clean():
     for dataset in ["stops", "calls", "collisions"]:
@@ -49,3 +49,24 @@ def test_time_boundaries():
     assert assign_time_block(
         pd.Timestamp("2024-01-07 01:00")
     ) == "Weekend nighttime"
+
+def test_is_dark():
+    daylight = pd.Timestamp("2024-06-21 12:00")
+    nighttime = pd.Timestamp("2024-06-21 23:00")
+
+    assert is_dark(daylight) is False
+    assert is_dark(nighttime) is True
+
+
+def test_rate_by_group():
+    sample = pd.DataFrame({"light_condition": ["Daylight", "Daylight", "Dark", "Dark"],
+        "searched": [1, 0, 1, 1]})
+
+    rates = rate_by_group(sample, outcome="searched", group="light_condition")
+
+    daylight_rate = rates.loc[rates["light_condition"] == "Daylight", "rate"].iloc[0]
+
+    dark_rate = rates.loc[rates["light_condition"] == "Dark", "rate"].iloc[0]
+
+    assert daylight_rate == 0.5
+    assert dark_rate == 1.0
