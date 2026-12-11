@@ -1,0 +1,22 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Virtual environments
+.venv/
+.env
+venv/
+
+# MyST build files
+_build/
+
+# System files
+.DS_Store
