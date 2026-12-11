@@ -1,0 +1,5 @@
+time_block,calls,stops,collisions,hours
+Weekday daytime,8.877,0.447,0.14,20864
+Weekday nighttime,3.701,0.25,0.029,11998
+Weekend nighttime,6.821,0.539,0.057,2610
+Weekend daytime,7.25,0.283,0.097,8352
