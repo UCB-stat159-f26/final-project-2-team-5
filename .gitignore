@@ -19,4 +19,4 @@ venv/
 _build/
 
 # System files
-.DS_Store
+.DS_Store_build/
