@@ -1,0 +1,19 @@
+name: bpd-analysis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - astral
+  - pytest
+  - jupyter
+  - jupyterlab
+  - nbconvert
+  - ipykernel
+  - requests
+  - pip
+  - pip:
+      - mystmd
