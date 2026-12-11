@@ -1,0 +1,42 @@
+game_date,day_of_week,season,opponent,kickoff_local,notes
+2020-11-27,Fri,2020,Stanford,13:30,COVID season; Nov 7 Washington and Dec 19 Arizona home games were canceled
+2020-12-05,Sat,2020,Oregon,16:00,COVID season
+2021-09-04,Sat,2021,Nevada,19:30,
+2021-09-18,Sat,2021,Sacramento State,13:00,
+2021-10-02,Sat,2021,Washington State,14:30,Homecoming
+2021-10-23,Sat,2021,Colorado,12:30,
+2021-10-30,Sat,2021,Oregon State,16:00,
+2021-12-04,Sat,2021,USC,20:00,Rescheduled from Nov 13 (COVID postponement)
+2022-09-03,Sat,2022,UC Davis,13:00,
+2022-09-10,Sat,2022,UNLV,13:00,
+2022-09-24,Sat,2022,Arizona,,Homecoming
+2022-10-22,Sat,2022,Washington,,
+2022-10-29,Sat,2022,Oregon,12:30,
+2022-11-19,Sat,2022,Stanford,14:30,Big Game
+2022-11-25,Fri,2022,UCLA,,
+2023-09-09,Sat,2023,Auburn,19:30,
+2023-09-16,Sat,2023,Idaho,13:00,
+2023-09-30,Sat,2023,Arizona State,12:00,
+2023-10-07,Sat,2023,Oregon State,19:00,
+2023-10-28,Sat,2023,USC,13:00,
+2023-11-11,Sat,2023,Washington State,13:00,
+2024-08-31,Sat,2024,UC Davis,14:00,
+2024-09-14,Sat,2024,San Diego State,19:30,
+2024-10-05,Sat,2024,Miami (FL),,
+2024-10-19,Sat,2024,NC State,,
+2024-10-26,Sat,2024,Oregon State,,
+2024-11-16,Sat,2024,Syracuse,12:00,
+2024-11-23,Sat,2024,Stanford,,Big Game
+2025-09-06,Sat,2025,Texas Southern,15:00,
+2025-09-13,Sat,2025,Minnesota,19:30,
+2025-10-04,Sat,2025,Duke,19:30,Homecoming
+2025-10-17,Fri,2025,North Carolina,19:30,
+2025-11-01,Sat,2025,Virginia,12:45,
+2025-11-29,Sat,2025,SMU,17:00,
+2026-09-05,Sat,2026,UCLA,19:30,
+2026-09-19,Sat,2026,Wagner,12:30,
+2026-09-25,Fri,2026,Clemson,19:30,
+2026-10-10,Sat,2026,Virginia Tech,,
+2026-10-17,Sat,2026,Wake Forest,,
+2026-11-21,Sat,2026,Stanford,,Big Game
+2026-11-28,Sat,2026,Pittsburgh,,
