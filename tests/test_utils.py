@@ -70,3 +70,10 @@ def test_rate_by_group():
 
     assert daylight_rate == 0.5
     assert dark_rate == 1.0
+
+def test_is_dark_dst_changes():
+    fall_back = pd.Timestamp("2021-11-07 01:35")
+    spring_forward = pd.Timestamp("2021-03-14 02:30")
+
+    assert is_dark(fall_back) is True
+    assert is_dark(spring_forward) is True

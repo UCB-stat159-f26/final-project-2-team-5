@@ -96,7 +96,7 @@ def is_dark(ts):
     timezone = ZoneInfo("America/Los_Angeles")
 
     if timestamp.tzinfo is None:
-        timestamp = timestamp.tz_localize(timezone)
+        timestamp = timestamp.tz_localize(timezone,ambiguous=False,nonexistent="shift_forward")
     else:
         timestamp = timestamp.tz_convert(timezone)
 
