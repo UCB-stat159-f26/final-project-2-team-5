@@ -24,7 +24,7 @@ def assign_time_block(ts):
 
     return "Weekday nighttime"
 
-    DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
 CALENDAR_CSV = DATA_DIR / "uc_berkeley_academic_calendar_daily.csv"
 GAMES_CSV = DATA_DIR / "cal_football_home_games.csv"
 
