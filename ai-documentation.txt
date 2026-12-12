@@ -30,4 +30,17 @@ Ishitha Vemula (Member A)
 
 Anika Kasula (Member B)
 -----------------------
-[Add your AI use here, or write "No AI tools were used."]
+Tool: ChatGPT/Codex (OpenAI), through the Codex app.
+
+Used for:
+- Guidance while writing and testing the is_dark and rate_by_group functions
+  and structuring the darkness analysis notebook.
+- Troubleshooting the collision timezone, daylight-saving-time handling, Git,
+  Conda, and Binder issues.
+
+How I checked the output:
+- Verified the collision timezone against the cleaning notebook and confirmed
+  the interpretation with my team.
+- Ran all 13 unit tests, executed the darkness notebook from a restarted
+  kernel, checked the resulting tables and figures, and ran the notebook
+  successfully in Binder.
