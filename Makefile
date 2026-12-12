@@ -43,6 +43,8 @@ analysis: kernel
 	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/02_weekend_nights.ipynb
 	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/03_darkness.ipynb
 	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/04_calendar.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/05_main_narrative.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/06_contributions_reflections.ipynb
 
 #Run tests
 test:
