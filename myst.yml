@@ -9,6 +9,8 @@ project:
   toc:
     - file: index.md
     - file: notebooks/01_data_cleaning.ipynb
+    - file: notebooks/02_weekend_nights.ipynb
+    - file: notebooks/03_darkness.ipynb
     - file: notebooks/04_calendar.ipynb
 site:
   template: book-theme
