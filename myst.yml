@@ -12,5 +12,10 @@ project:
     - file: notebooks/02_weekend_nights.ipynb
     - file: notebooks/03_darkness.ipynb
     - file: notebooks/04_calendar.ipynb
+    - file: notebooks/05_main_narrative.ipynb
+    - file: notebooks/06_contributions_reflections.ipynb
+    
 site:
   template: book-theme
+
+  
