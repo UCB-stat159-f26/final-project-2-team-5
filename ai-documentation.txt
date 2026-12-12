@@ -25,7 +25,17 @@ How I checked the output:
 
 Ishitha Vemula (Member A)
 -------------------------
-[Add your AI use here, or write "No AI tools were used."]
+Tool: ChatGPT through Codex. 
+
+Used for:
+- To troubleshoot a terminal error when running make env from incorrect directories.
+- To identify the appropriate git stash command to temporarily store changes to notebook outputs generated. I was worried about deleting current notebooks and progress when I had to test these commands so I made sure I was doing it right. 
+
+How I checked my output
+- made a test file to make sure the commands were active before using them on project file
+- rechecked all tests and environment testing to make sure it didn’t change previous setup 
+
+**Written through Anika's laptop due to technical difficulties
 
 
 Anika Kasula (Member B)
