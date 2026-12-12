@@ -2,6 +2,8 @@
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/UCB-stat159-f26/final-project-2-team-5/main?urlpath=lab/tree/notebooks/05_main_narrative.ipynb)
 
+**Project website:** [View the published report](https://ucb-stat159-f26.github.io/final-project-2-team-5/)
+
 STAT 159 Final Project | Fall 2026 | UC Berkeley
 
 Authors: Ishitha Vemula, Anika Kasula, and Preisha Agarwal
