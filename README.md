@@ -84,7 +84,11 @@ make kernel
 To execute the three analysis notebooks and run the unit tests:
 make all
 
-To recreate the cleaned datasets, download the original raw datasets into `data/raw/` and run:
+If all raw datasets are available in `data/raw/`, the Makefile automatically executes the data cleaning notebook before running the analysis notebooks.
+
+If the raw datasets are unavailable, the Makefile skips data cleaning and uses the processed datasets included in the repository. This allows the analysis to run without downloading the original raw datasets.
+
+To execute the data cleaning notebook independently when the raw datasets are available:
 make clean-data
 
 The analysis notebooks use the processed datasets included in the repository. Downloading the original raw datasets is not necessary to reproduce the analyses from the cleaned data.
