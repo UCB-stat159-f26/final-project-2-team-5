@@ -1,0 +1,61 @@
+This repository contains code, text, figures, and data. Each is licensed
+separately as described below.
+
+Copyright (c) 2026 Ishitha Vemula, Anika Kasula, and Preisha Agarwal
+
+
+1. CODE: BSD 3-Clause License
+-----------------------------
+Applies to all source code in this repository, including src/, tests/,
+the Makefile, and the code cells of the notebooks.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+
+2. TEXT AND FIGURES: Creative Commons Attribution 4.0 International (CC BY 4.0)
+------------------------------------------------------------------------------
+Applies to the written content of this repository, including the README,
+the site pages, the markdown cells of the notebooks, and all figures in
+figures/.
+
+You are free to share and adapt this material for any purpose, provided
+you give appropriate credit, link to the license, and indicate if changes
+were made. Full license text: https://creativecommons.org/licenses/by/4.0/
+
+
+3. DATA
+-------
+Berkeley Police Department data (calls for service, stop data, and traffic
+collisions) were obtained from the City of Berkeley Open Data Portal and
+remain subject to the City of Berkeley's terms of use. The cleaned files in
+data/processed/ are derived from that data and are shared under the same
+terms.
+
+The UC Berkeley academic calendar files and the Cal football home game file
+in data/ were compiled by the authors from publicly available UC Berkeley
+Office of the Registrar academic calendars and Cal Athletics schedules.
+These compiled files are released under CC BY 4.0.
