@@ -1,5 +1,9 @@
 .PHONY: env kernel all clean-data check-raw analysis test
 
+# Use the named project environment when it exists.
+# Otherwise, use the currently active environment, such as Binder's.
+PROJECT_RUN := $(shell conda env list | grep -q '^bpd-analysis[[:space:]]' && echo 'conda run -n bpd-analysis')
+
 #Create or update the project environment
 env:
 	@if conda env list | grep -q '^bpd-analysis[[:space:]]'; then \
@@ -10,7 +14,7 @@ env:
 
 #Register the project kernel
 kernel:
-	conda run -n bpd-analysis python -m ipykernel install --user --name bpd-analysis
+	$(PROJECT_RUN) python -m ipykernel install --user --name bpd-analysis
 
 #run all analyses and tests
 all: check-raw
@@ -32,14 +36,14 @@ check-raw:
 
 #Recreate cleaned datasets from raw data
 clean-data: kernel
-	conda run -n bpd-analysis jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/01_data_cleaning.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/01_data_cleaning.ipynb
 
 #Execute analysis notebooks
 analysis: kernel
-	conda run -n bpd-analysis jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/02_weekend_nights.ipynb
-	conda run -n bpd-analysis jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/03_darkness.ipynb
-	conda run -n bpd-analysis jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/04_calendar.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/02_weekend_nights.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/03_darkness.ipynb
+	$(PROJECT_RUN) jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=bpd-analysis notebooks/04_calendar.ipynb
 
 #Run tests
 test:
-	conda run -n bpd-analysis python -m pytest
+	$(PROJECT_RUN) python -m pytest
