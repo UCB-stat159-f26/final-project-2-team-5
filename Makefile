@@ -16,6 +16,7 @@ kernel:
 all: check-raw
 	$(MAKE) analysis
 	$(MAKE) test
+
 # Run data cleaning only when all raw datasets are available
 check-raw:
 	@if [ -f data/raw/calls_2016_2021.csv ] && \
