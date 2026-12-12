@@ -1,0 +1,33 @@
+AI Documentation
+STAT 159 Final Project, Fall 2026
+Team: Ishitha Vemula, Anika Kasula, Preisha Agarwal
+
+Each member describes the AI tools they used, what they used them for, and
+how they checked the output. All AI-assisted work was reviewed, tested, and
+edited by the team member responsible for it.
+
+
+Preisha Agarwal (Member C)
+--------------------------
+Tool: Claude (Anthropic), through the Claude app.
+
+Used for:
+- Finding official sources for the UC Berkeley academic calendar (Registrar)
+  and Cal home football game dates, and generating the calendar and game day CSV files.
+- Troubleshooting pytest import errors, the conda environment, and the MyST site and GitHub Pages deployment.
+
+How I checked the output:
+- Spot-checked calendar dates against the Registrar's academic calendar PDFs
+  and game dates against published schedules.
+- Ran all unit tests (pytest) and ran the calendar notebook end to end in the
+  project environment.
+
+
+Ishitha Vemula (Member A)
+-------------------------
+[Add your AI use here, or write "No AI tools were used."]
+
+
+Anika Kasula (Member B)
+-----------------------
+[Add your AI use here, or write "No AI tools were used."]
